@@ -1,0 +1,5 @@
+{"ts": "2026-11-28T12:33:54+00:00", "event": "run_started", "task_count": 1, "max_iterations": 200, "max_cost_units": 2000000, "kill_flag": "/tmp/agentware-verify/KILL_SWITCH"}
+{"ts": "2026-11-28T12:33:54+00:00", "event": "task_started", "task_id": "demo-idor", "title": "Evidence on IDOR / broken object level authorization in public APIs"}
+{"ts": "2026-11-28T12:33:54+00:00", "event": "evidence_collected", "task_id": "demo-idor", "source": "/home/hatch/workspace/goals/agentware-hackathon/files/app/examples/sample_evidence.txt", "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe", "chars": 3534, "relevance": 8.304}
+{"ts": "2026-11-28T12:33:54+00:00", "event": "task_finished", "task_id": "demo-idor", "findings": 1, "errors": 0}
+{"ts": "2026-11-28T12:33:54+00:00", "event": "run_finished", "iterations": 1, "cost_units": 3534, "stopped_by": null}

@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "demo-idor",
+      "title": "Evidence on IDOR / broken object level authorization in public APIs",
+      "keywords": [
+        "idor",
+        "api",
+        "authorization",
+        "object",
+        "account"
+      ],
+      "findings": [
+        {
+          "source": "/home/hatch/workspace/goals/agentware-hackathon/files/app/examples/sample_evidence.txt",
+          "kind": "file",
+          "fetched_at": "2026-11-28T12:33:54+00:00",
+          "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe",
+          "chars": 3534,
+          "relevance": 8.304,
+          "summary": [
+            "This class of flaw is called IDOR, or insecure direct object reference, and in API security taxonomies it is grouped under broken object level authorization.",
+            "IDOR and broken object level authorization remain among the most common API findings in bug bounty programs.",
+            "The researcher verified the fix by replaying the cross-account requests, and every object from account A now returns 404 for account B."
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "stopped_by": null,
+  "iterations": 1,
+  "cost_units": 3534
+}
