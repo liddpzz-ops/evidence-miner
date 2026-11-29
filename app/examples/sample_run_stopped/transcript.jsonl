@@ -1,0 +1,7 @@
+{"ts": "2026-11-28T12:33:58+00:00", "event": "run_started", "task_count": 1, "max_iterations": 3, "max_cost_units": 2000000, "kill_flag": "/tmp/agentware-verify/KILL2"}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "task_started", "task_id": "many", "title": "budget test"}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "evidence_collected", "task_id": "many", "source": "/tmp/agentware-verify/ex/sample_evidence.txt", "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe", "chars": 3534, "relevance": 2.12}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "evidence_collected", "task_id": "many", "source": "/tmp/agentware-verify/ex/sample_evidence.txt", "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe", "chars": 3534, "relevance": 2.12}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "evidence_collected", "task_id": "many", "source": "/tmp/agentware-verify/ex/sample_evidence.txt", "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe", "chars": 3534, "relevance": 2.12}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "kill_switch_tripped", "reason": "iteration budget exhausted (3/3)"}
+{"ts": "2026-11-28T12:33:58+00:00", "event": "run_finished", "iterations": 3, "cost_units": 10602, "stopped_by": "iteration budget exhausted (3/3)"}

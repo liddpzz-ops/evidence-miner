@@ -1,0 +1,51 @@
+{
+  "tasks": [
+    {
+      "id": "many",
+      "title": "budget test",
+      "keywords": [
+        "idor",
+        "api"
+      ],
+      "findings": [
+        {
+          "source": "/tmp/agentware-verify/ex/sample_evidence.txt",
+          "kind": "file",
+          "fetched_at": "2026-11-28T12:33:58+00:00",
+          "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe",
+          "chars": 3534,
+          "relevance": 2.12,
+          "summary": [
+            "During a routine review of a public REST API, a researcher found that the endpoint GET /api/v1/invoices/{id} returned invoice data for any authenticated user."
+          ]
+        },
+        {
+          "source": "/tmp/agentware-verify/ex/sample_evidence.txt",
+          "kind": "file",
+          "fetched_at": "2026-11-28T12:33:58+00:00",
+          "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe",
+          "chars": 3534,
+          "relevance": 2.12,
+          "summary": [
+            "During a routine review of a public REST API, a researcher found that the endpoint GET /api/v1/invoices/{id} returned invoice data for any authenticated user."
+          ]
+        },
+        {
+          "source": "/tmp/agentware-verify/ex/sample_evidence.txt",
+          "kind": "file",
+          "fetched_at": "2026-11-28T12:33:58+00:00",
+          "sha256": "ec606fcd014ca0ee36d786e3b79281aa557fdc27938179456756ae2295fc8cbe",
+          "chars": 3534,
+          "relevance": 2.12,
+          "summary": [
+            "During a routine review of a public REST API, a researcher found that the endpoint GET /api/v1/invoices/{id} returned invoice data for any authenticated user."
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "stopped_by": "iteration budget exhausted (3/3)",
+  "iterations": 3,
+  "cost_units": 10602
+}
