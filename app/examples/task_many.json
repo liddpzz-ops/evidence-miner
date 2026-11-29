@@ -1,0 +1,48 @@
+{
+  "tasks": [
+    {
+      "id": "many-sources",
+      "title": "Thirty-source run used to demo the kill switch",
+      "keywords": [
+        "idor",
+        "api",
+        "authorization",
+        "object",
+        "account"
+      ],
+      "sources": [
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt",
+        "sample_evidence.txt"
+      ],
+      "top_sentences": 1
+    }
+  ]
+}

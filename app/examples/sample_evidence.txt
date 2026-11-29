@@ -1,0 +1,17 @@
+Writeup: Broken Object Level Authorization in a Public API (sample evidence for offline demo)
+
+Summary. During a routine review of a public REST API, a researcher found that the endpoint GET /api/v1/invoices/{id} returned invoice data for any authenticated user. The API checked that the caller was logged in, but it never checked that the invoice object belonged to the caller. This class of flaw is called IDOR, or insecure direct object reference, and in API security taxonomies it is grouped under broken object level authorization.
+
+Reproduction. The researcher created two test accounts, account A and account B. Account A created an invoice and received object id 1001. When account B requested /api/v1/invoices/1001 with its own token, the API returned the full invoice, including the customer name, address, and payment status. Changing the object id to 1002 returned another user's invoice as well. No authorization check compared the object owner with the token subject.
+
+Impact. Because object ids were sequential, an attacker could enumerate every invoice in the system. The exposed data included billing addresses and partial payment details. The researcher estimated that more than forty thousand objects were reachable through this single endpoint. Similar patterns were later found on the orders endpoint and the support ticket endpoint, which suggests the missing authorization check was systemic rather than a one-off mistake.
+
+Why it happens. Developers often add authentication middleware and assume the job is done. Authentication proves who the caller is, but authorization decides what that caller may access. Every handler that loads an object by id must verify ownership or role before returning data. Frameworks rarely do this automatically, so the check has to be written per endpoint, and it is easy to forget on new routes.
+
+Remediation. The vendor fixed the issue by adding an ownership check in the API handler: the object is loaded together with the caller's tenant id, and the query filters on both. They also added regression tests that request objects across accounts and expect a 404 response. Using unguessable object identifiers, such as UUIDs, was added as defense in depth, but the team correctly treated the authorization check as the real fix.
+
+Lessons for researchers. IDOR and broken object level authorization remain among the most common API findings in bug bounty programs. A reliable method is to create two accounts, seed objects in one, and replay every request with the other account's token. Any response that returns the first account's object is a candidate finding. Documenting impact with a small sample, rather than dumping the whole database, keeps the report within program rules.
+
+Disclosure timeline. The report was submitted on day one with a clear reproduction case. The vendor acknowledged the report on day two and shipped a fix on day nine. The researcher verified the fix by replaying the cross-account requests, and every object from account A now returns 404 for account B. The program awarded a bounty and published the report with the vendor's permission.
+
+Additional notes. Rate limiting would not have fixed this flaw, because the authorization check itself was missing. Logging did exist, but no alert fired on cross-account object access, which shows why detection rules should watch for authorization failures. The API gateway already validated tokens correctly, which underlines that authentication and authorization are separate controls that must both be tested.
